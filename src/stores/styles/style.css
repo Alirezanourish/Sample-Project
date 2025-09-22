@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme{
+
+    --font-Pinar: "Pinar";
+    --font-Yekan: "Yekan";
+    --font-Web: "Web";
+    --font-Vazirmatn:"Vazir";
+    --color-maincolor: #cb79e1;
+    --color-secondery: rgba(119, 87, 183, 0.78);
+    --animate-zoom : zoom 10s ease-in-out infinite;
+}
+
+@keyframes zoom {
+    0% {
+        background-size: 100%;
+    }
+    50% {
+        background-size: 110%;
+    }
+    100% {
+        background-size: 100%;
+    }
+}
+
+
+
+@font-face {
+    font-family: Pinar;
+    font-weight: normal;
+    src: url("@/assets/fonts/pinar/Pinar-Bold.ttf") format("truetype");
+    src: url("@/assets/fonts/pinar/Pinar-Bold.woff2") format("woff");
+
+}
+
+@font-face {
+    font-family: Yekan;
+    font-weight: normal;
+    src: url("@/assets/fonts/iranyekan/ttf/iranyekanwebregular.ttf") format("truetype");
+    src: url("@/assets/fonts/iranyekan/woff/iranyekanwebregular.woff") format("woff");
+}
+
+@font-face {
+    font-family: Yekan;
+    font-weight: bold;
+    src: url("@/assets/fonts/iranyekan/ttf/iranyekanwebbold.ttf") format("truetype");
+    src: url("@/assets/fonts/iranyekan/woff/iranyekanwebbold.woff") format("woff");
+}
+
+@font-face {
+    font-family: Web;
+    font-weight: normal;
+    src: url("@/assets/fonts/webfonts/fa-regular-400.ttf") format("truetype");
+    src: url("@/assets/fonts/webfonts/fa-regular-400.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: Vazirmatn;
+    font-weight: normal;
+    src: url("@/assets/fonts/vazir/Vazirmatn-Regular.ttf") format("truetype");
+    src: url("@/assets/fonts/vazir/Vazirmatn-Regular.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: Vazirmatn;
+    font-weight: bold;
+    src: url("@/assets/fonts/vazir/Vazirmatn-Bold.ttf") format("truetype");
+    src: url("@/assets/fonts/vazir/Vazirmatn-Bold.woff2") format("woff2");
+}
+
+
+
