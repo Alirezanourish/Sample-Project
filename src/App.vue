@@ -2,10 +2,10 @@
 
   <div id="app">
 
-<!--    <router-view/>-->
+   <router-view/>
 <!--  <Profile/>-->
 <!-- <TestForm/> -->
-     <TestForm2/>
+     <!-- <TestForm2/> -->
   </div>
 
 
